@@ -1,5 +1,11 @@
 # DevSecOps Project: Secure CI/CD Pipeline on Local Ubuntu Using Jenkins, SonarQube & Trivy
 
+
+**Live interview demo:** [Open the visual walkthrough](https://rybnd.github.io/devsecops-local-cicd-pipeline/)
+
+> The page shows labeled sample scenario values. It does not connect to live infrastructure or claim measured production results.
+
+
 A hands-on DevOps project that brings together Jenkins, SonarQube, and Trivy — all running locally with Docker Compose — to create a cost-free and secure CI/CD pipeline.
 
 ## **🧭 Introduction**
