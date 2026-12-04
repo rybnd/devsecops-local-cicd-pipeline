@@ -1232,3 +1232,8 @@ I’d love to hear your feedback! Feel free to share your thoughts.
 ### 📢 **Stay Connected**
 
 ![Follow Me](https://imgur.com/2j7GSPs.png)
+
+
+## Hosted security-gate scenario
+
+The visual walkthrough shows an illustrative vulnerable image, a critical-CVE release block, and a sample patch-and-rerun path. These findings are fixtures, not Trivy output; run the local Jenkins/SonarQube/Trivy stack to produce actual scan evidence.
